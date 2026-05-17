@@ -51,9 +51,9 @@
     "cookie": "^1.0.2",
     "esbuild": "catalog:",
     "express": "^5.1.0",
-    "path-to-regexp": "^6.3.0",
+    "path-to-regexp": "^7.0.0",
     "urlpattern-polyfill": "^10.1.0",
-    "yaml": "^2.8.1"
+    "yaml": "^2.8.3"
   },
   "devDependencies": {
     "@types/aws-lambda": "^8.10.158",
